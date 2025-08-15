@@ -1,0 +1,22 @@
+{
+  "name": "reactive-weather-dashboard",
+  "version": "1.0.0",
+  "description": "Develop a real-time weather dashboard using the MERN Stack.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run start\" \"npm run client\""
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^0.21.1",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "mongoose": "^5.9.25",
+    "socket.io": "^3.0.3",
+    "concurrently": "^5.3.0"
+  },
+  "devDependencies": {}
+}
